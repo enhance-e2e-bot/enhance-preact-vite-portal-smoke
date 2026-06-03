@@ -1,0 +1,10 @@
+{
+  "name": "enhance-preact-vite-portal-smoke",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:frontend": "bun node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4186",
+    "dev:backend": "bun backend.ts"
+  }
+}
