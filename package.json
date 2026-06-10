@@ -4,7 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev:frontend": "bun node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4186",
+    "dev:frontend": "vite --host 127.0.0.1 --port 4186 --strictPort",
     "dev:backend": "bun backend.ts"
+  },
+  "dependencies": {
+    "preact": "^10.24.0",
+    "vite": "^7.3.0"
   }
 }
